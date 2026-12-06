@@ -1,0 +1,12 @@
+{
+  "method": "Controlled JS execution in assistant tool isolate, same function bodies as source and test; standalone Node invocation not run",
+  "sampledAges": 19900,
+  "horizon": 1000000,
+  "nodes": 268,
+  "maxRelativeError": 0.0008563104994934179,
+  "maxAt": 1000000,
+  "exactArithmeticBound": 0.0012153108790199953,
+  "normalizedSequenceSteps": 256,
+  "maxMeanError": 0.0000014437537877998174,
+  "negativeControls": 4
+}
