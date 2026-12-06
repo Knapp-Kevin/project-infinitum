@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
+<title id="title">Project INFINITUM</title><desc id="desc">Infinite horizons, finite resources, verifiable results. A mathematical infinity curve on a navy background.</desc>
+<rect width="1200" height="300" rx="18" fill="#101d33"/>
+<g stroke="#2b435b" stroke-width="1" opacity=".55"><path d="M800 30V270M850 30V270M900 30V270M950 30V270M1000 30V270M1050 30V270M1100 30V270M1150 30V270M765 50H1170M765 100H1170M765 150H1170M765 200H1170M765 250H1170"/></g>
+<path d="M780 150C830 35 900 35 975 150S1120 265 1170 150C1120 35 1050 35 975 150S830 265 780 150Z" fill="none" stroke="#81e0d2" stroke-width="5"/>
+<circle cx="975" cy="150" r="7" fill="#f4c77c"/>
+<text x="70" y="72" font-family="system-ui,sans-serif" font-size="19" letter-spacing="5" fill="#81e0d2">MATHEMATICAL RESEARCH</text>
+<text x="65" y="156" font-family="system-ui,sans-serif" font-weight="700" font-size="82" fill="#f5f7fa">INFINITUM</text>
+<text x="70" y="207" font-family="system-ui,sans-serif" font-size="25" fill="#c4d4e4">Infinite horizons. Finite resources.</text>
+<text x="70" y="241" font-family="system-ui,sans-serif" font-size="25" fill="#c4d4e4">Verifiable results.</text>
+</svg>
