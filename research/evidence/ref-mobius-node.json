@@ -1,0 +1,13 @@
+{
+  "date": "2026-12-07",
+  "reviewedCommit": "d842c4f2bd21510af6c14b9cc3b94f9fba9c0042",
+  "path": "tests/mobius-topology.mjs",
+  "gitBlob": "44a8fe28902e862e390c8be9b78b244603fe39c2",
+  "method": "Retrieved text copied to isolated local file; git hash-object matched exact upstream blob before execution. Not a full checkout or independent review.",
+  "command": "node tests/mobius-topology.mjs",
+  "runtime": "Node.js v22.16.0",
+  "exitCode": 0,
+  "meshChecks": 16,
+  "seamSamples": 297,
+  "maxSeamError": 2.4980018054066022e-15
+}
