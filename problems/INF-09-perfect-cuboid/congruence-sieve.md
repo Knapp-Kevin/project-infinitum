@@ -49,6 +49,6 @@ Consequently no such finite collection of the raw square-residue tests can estab
 - [Executable test](../../tests/cuboid-congruences.mjs)
 - [Evidence receipt](../../research/evidence/inf-09-congruences.json)
 
-Eight complete local residue enumerations, nine constructive modular witnesses, one invalid triple and three invalid modulus controls passed using the same function bodies in a controlled JavaScript isolate. Standalone Node execution has not been performed. The exact counts are computational evidence of the enumerated finite sets, not independent mathematical review.
+Eight complete local residue enumerations, nine constructive modular witnesses, one invalid triple and three invalid modulus controls passed using the same function bodies in a controlled JavaScript isolate. The committed source and test subsequently passed in standalone Node.js 22.16.0 after matching both Git blob hashes; see the [runtime receipt](../../research/evidence/inf-09-congruences-node.json). The exact counts are computational evidence of the enumerated finite sets, not independent mathematical review.
 
 Return to structural approaches: simultaneous primitive Pythagorean parametrizations, arithmetic restrictions coupling face diagonals, and rational points on the associated variety. Consult the primary literature before claiming stronger or novel results. Do not extend the modulus collection merely to report a smaller fraction.
