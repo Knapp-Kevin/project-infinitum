@@ -60,6 +60,12 @@ Rechecked on 2026-12-07: [Clay's 4 December statement](https://www.claymath.org/
 
 Three exact-blob standalone tests have passed under Node.js 22.16.0: [Möbius topology](evidence/ref-mobius-node.json), [Collatz residue descent](evidence/inf-03-residues-node.json), and [perfect cuboid congruences](evidence/inf-09-congruences-node.json). The latter two reproduce the 63,422/65,536 depth-16 residue count and the exact eight-modulus CRT count, respectively. This establishes only the recorded runtime checks, not complete lane acceptance, independent review, or a full clean-checkout run.
 
+## Additional qualification progress
+
+INF-20: [explicit quintic obstruction](../problems/INF-20-general-quintic/explicit-obstruction.md) provides a written argument, sourced Galois criterion and a locally executed exact permutation-group experiment. The [receipt](evidence/inf-20-quintic-groups.json) records Node.js 22.16.0, exact committed test blob and a separate SymPy calculation. Independent review remains outstanding.
+
+Licensing selection delegated by the owner on 2026-12-07: [MIT](../LICENSE) for original project software and associated documentation, subject to rights held by contributors. [Provenance notice](../NOTICE.md) distinguishes linked external works and unresolved redistribution rights. License text committed; full rights audit still required.
+
 ## Current release blockers
 
 - No complete independent lane reviews or formal-check receipts for local arguments.
