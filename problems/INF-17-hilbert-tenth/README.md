@@ -18,6 +18,6 @@ Davis–Putnam–Robinson–Matiyasevich theorem; Matiyasevich (1970), Enumerabl
 
 ## INFINITUM research
 
-Map the reduction from computably enumerable predicates; distinguish integer, rational and restricted-degree variants.
+[Computation-to-polynomial reference](../../reference/computation-and-diophantine.md) gives the conditional reductions, an explicit bounded interpolation construction and 375 finite execution instances checked in Node. This is not a proof of the full DPRM theorem.
 
 Add dated evidence, candidate proof artifacts and rejected approaches in this dossier; keep shared implementation and receipts linked rather than duplicated.
