@@ -49,6 +49,15 @@ The command evaluates a harmonic kernel approximation at 19,900 sampled ages thr
 
 Expected report fields include `sampledAges`, `nodes`, `maxRelativeError` and `exactArithmeticBound`. The [initial experiment receipt](research/evidence/eng-01.json) records results observed in a controlled JavaScript execution environment. Standalone Node invocation and clean-checkout onboarding have not yet been verified.
 
+### Explore exact arithmetic
+
+```sh
+node tests/euler-interval.mjs
+node tests/integer-surveys.mjs
+```
+
+These experiments return a rational enclosure of Euler's constant and finite surveys of Collatz, Goldbach, twin primes and perfect cuboids. See the [mathematical derivations and observed boundaries](research/exact-arithmetic.md). Standalone Node execution remains unverified.
+
 ## Research portfolio
 
 The [canonical register](research/problems.md) contains the full scope and dated external-status snapshot. This summary groups work by research question rather than by perceived difficulty.
@@ -87,10 +96,13 @@ The underlying exponential-sum technique is established prior art, including [Be
 |---|---|
 | [research/problems.md](research/problems.md) | Canonical research questions and status |
 | [research/harmonic-memory.md](research/harmonic-memory.md) | Derivations, assumptions and error bounds |
+| [research/exact-arithmetic.md](research/exact-arithmetic.md) | Exact rational enclosure and bounded integer surveys |
 | [research/established-limits.md](research/established-limits.md) | Known impossibility proof reconstructions and necessary conditions |
 | [research/evidence/eng-01.json](research/evidence/eng-01.json) | Reproducible experiment parameters and observed results |
 | [src/harmonic-memory.mjs](src/harmonic-memory.mjs) | Scalar reference implementation |
 | [tests/harmonic-memory.mjs](tests/harmonic-memory.mjs) | Experiment and negative controls |
+| [src/euler-interval.mjs](src/euler-interval.mjs) and [tests/euler-interval.mjs](tests/euler-interval.mjs) | Exact rational arithmetic experiment |
+| [src/integer-surveys.mjs](src/integer-surveys.mjs) and [tests/integer-surveys.mjs](tests/integer-surveys.mjs) | Finite integer investigations |
 | [assets/](assets/) | Original project presentation graphics |
 
 ## Evidence and proof standards
