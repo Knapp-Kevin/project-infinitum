@@ -53,7 +53,7 @@ node tests/harmonic-memory.mjs
 
 The command evaluates a harmonic kernel approximation at 19,900 sampled ages through one million, compares a recurrent implementation with explicit weighted sums for a 256-step sequence, and exercises four invalid-input controls. It emits a JSON report or throws an error on a failed check.
 
-Expected report fields include `sampledAges`, `nodes`, `maxRelativeError` and `exactArithmeticBound`. The [initial experiment receipt](research/evidence/eng-01.json) records results observed in a controlled JavaScript execution environment. Standalone Node invocation and clean-checkout onboarding have not yet been verified.
+Expected report fields include `sampledAges`, `nodes`, `maxRelativeError` and `exactArithmeticBound`. The [initial experiment receipt](research/evidence/eng-01.json) records controlled JavaScript results; the [reliability receipt](research/evidence/eng-01-reliability.json) reproduces them in Node.js 22.16.0 against exact committed blobs and qualifies the transactional overflow repair. Clean-checkout onboarding remains unverified.
 
 ### Explore exact arithmetic
 
