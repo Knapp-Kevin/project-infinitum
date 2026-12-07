@@ -6,6 +6,8 @@
 
 **A mathematical reference library and research program for the limits of knowledge, computation and machine intelligence.**
 
+> Be ambitious in what we investigate, conservative in what we claim, and relentless in what we verify.
+
 ## Why
 
 Some mathematical questions have resisted proof for centuries. Others have been shown to be impossible to solve under specific rules. Understanding the difference matters: a proof can reveal new tools for reasoning, and a proven limitation can prevent engineers from pursuing an impossible design.
