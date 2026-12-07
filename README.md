@@ -1,6 +1,6 @@
 # Project INFINITUM
 
-![Project INFINITUM: infinite horizons, finite resources, verifiable results](assets/banner.svg)
+![Project INFINITUM: infinite horizons, finite resources, verifiable results; shaded Möbius strip representing continuous refinement](assets/banner.svg)
 
 [![Research status: experimental](assets/research-status.svg)](research/problems.md)
 
