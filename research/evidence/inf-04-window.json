@@ -1,0 +1,80 @@
+{
+  "method": "Same function bodies in controlled JavaScript isolate; exact finite integer state IDs; independent successor calculation in certificate verifier; standalone Node not run",
+  "enumeration": [
+    {
+      "n": 1,
+      "radius": 3,
+      "total": 25,
+      "halted": 5,
+      "certified": 16,
+      "unknown": 4,
+      "maxHalt": 1
+    },
+    {
+      "n": 2,
+      "radius": 3,
+      "total": 6561,
+      "halted": 1165,
+      "certified": 4506,
+      "unknown": 890,
+      "maxHalt": 6
+    }
+  ],
+  "opn": [
+    {
+      "status": "UNKNOWN_ABSTRACT_HALT",
+      "radius": 0,
+      "visited": 40,
+      "abstractWitnessLength": 10
+    },
+    {
+      "status": "UNKNOWN_ABSTRACT_HALT",
+      "radius": 1,
+      "visited": 108,
+      "abstractWitnessLength": 11
+    },
+    {
+      "status": "UNKNOWN_ABSTRACT_HALT",
+      "radius": 2,
+      "visited": 291,
+      "abstractWitnessLength": 11
+    },
+    {
+      "status": "UNKNOWN_ABSTRACT_HALT",
+      "radius": 3,
+      "visited": 1423,
+      "abstractWitnessLength": 24
+    },
+    {
+      "status": "UNKNOWN_ABSTRACT_HALT",
+      "radius": 4,
+      "visited": 3017,
+      "abstractWitnessLength": 24
+    },
+    {
+      "status": "UNKNOWN_ABSTRACT_HALT",
+      "radius": 5,
+      "visited": 12543,
+      "abstractWitnessLength": 38
+    },
+    {
+      "status": "UNKNOWN_ABSTRACT_HALT",
+      "radius": 6,
+      "visited": 43327,
+      "abstractWitnessLength": 52
+    },
+    {
+      "status": "UNKNOWN_ABSTRACT_HALT",
+      "radius": 7,
+      "visited": 71813,
+      "abstractWitnessLength": 70
+    },
+    {
+      "status": "UNKNOWN_ABSTRACT_HALT",
+      "radius": 8,
+      "visited": 40031,
+      "abstractWitnessLength": 93
+    }
+  ],
+  "controls": 5
+}
