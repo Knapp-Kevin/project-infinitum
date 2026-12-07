@@ -131,6 +131,8 @@ A numerical approximation cannot establish irrationality. Passing finite tests c
 
 ## Research roadmap
 
+The [research rotation and return points](research/rotation.md) record where investigations stand, which approaches are worth revisiting and the next concrete proof obligations. Research may rotate between lanes when progress stalls; no open problem is declared solved merely because its investigation is parked.
+
 1. Reconstruct and independently audit known mathematical limits.
 2. Study the Euler–Mascheroni irrationality problem and isolate precise nonvanishing and convergence obligations.
 3. Develop tractable subproblems for Collatz, perfect cuboids and other open conjectures.
