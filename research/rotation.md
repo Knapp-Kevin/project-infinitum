@@ -8,7 +8,7 @@ Before preparing a public candidate, consult the [publication qualification gate
 
 ## Current checkpoint
 
-- **ENG-01 harmonic memory:** parked after [11–38 state bounds at 0.1% tolerance](../problems/ENG-01-harmonic-memory/tighter-bounds.md). Return to stronger componentwise rank bounds, published exponential reduction, or finite-precision recurrent reliability. Formal review outstanding.
+- **ENG-01 harmonic memory:** parked after [11–38 state bounds at 0.1% tolerance](../problems/ENG-01-harmonic-memory/tighter-bounds.md). [Transactional reliability and sharp normalization](../problems/ENG-01-harmonic-memory/reliability.md) repairs overflow corruption and tightens the exact-arithmetic normalized error bound. Return to recurrence roundoff certification, stronger componentwise rank bounds or published exponential reduction. Formal review outstanding.
 - **INF-03 Collatz:** [symbolic residue descent](../problems/INF-03-collatz/residue-descent.md) and [external literature](../problems/INF-03-collatz/research.md). Return to adaptive stopping times and the relationship with inverse-orbit constraints, using the published sieve literature. Fixed-depth exhaustive coverage is impossible.
 - **INF-01 Euler–Mascheroni:** [literature routes](../problems/INF-01-euler-mascheroni/research.md). Return to the original Sondow definitions and exact identity; finite denominator exclusion is insufficient.
 - **INF-14 odd perfect numbers:** [elementary necessary conditions](../problems/INF-14-odd-perfect-number/necessary-conditions.md) and [literature intake](../problems/INF-14-odd-perfect-number/research.md). Return to published factor-chain methods or audit the external Turing-machine reduction with INF-04. No nonexistence proof.
