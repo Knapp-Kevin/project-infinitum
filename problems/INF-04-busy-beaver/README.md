@@ -14,7 +14,7 @@ Radó (1962), On Non-Computable Functions; [Busy Beaver Challenge](https://bbcha
 
 ## Research and candidate solutions
 
-Initial reference intake only. A dated search for the latest publications, candidate proofs and independent evaluations is pending. Historical references above are starting points, not an assertion of recency or completeness.
+[Literature and formal artifacts (2026-12-07)](research.md): S(5)=47,176,870 and related values externally formally verified; S(6) work ongoing. Local proof compilation pending.
 
 ## INFINITUM research
 
