@@ -4,15 +4,15 @@ Status snapshot: 2026-12-06. This is the canonical scope; status concerns mathem
 
 | ID | Problem | Exact target or scope | External status | Next research step |
 |---|---|---|---|---|
-| INF-01 | Euler–Mascheroni constant | Prove or disprove gamma in Q | Open | Construct nonzero vanishing integer linear forms |
+| INF-01 | Euler–Mascheroni constant | Prove or disprove gamma in Q | Open | [Exact enclosure and finite denominator exclusion](exact-arithmetic.md); construct nonzero vanishing linear forms |
 | INF-02 | P vs NP | Decide P = NP for decision languages | Open | Study relativization, natural proofs and algebrization barriers |
-| INF-03 | Collatz | Every positive integer reaches 1 under 3n+1 or n/2 | Open | Separate finite verification from global descent |
+| INF-03 | Collatz | Every positive integer reaches 1 under 3n+1 or n/2 | Open | [Finite descent through 100000](exact-arithmetic.md); prove universal descent |
 | INF-04 | Busy Beaver | Compute specific BB(n) with explicit machine convention | General function uncomputable | Select finite n and formal machine model |
 | INF-05 | Riemann hypothesis | Every nontrivial zeta zero has real part 1/2 | External formal proof announced; acceptance pending | Audit exact theorem and dependencies |
 | INF-06 | Continuum hypothesis | Decide whether 2^aleph0 = aleph1 | Independent of ZFC, assuming consistency | Reconstruct independence and compare added axioms |
-| INF-07 | Goldbach | Every even integer >= 4 is a sum of two primes | Open | Review sieve barriers |
-| INF-08 | Twin primes | Infinitely many primes p with p+2 prime | Open | Audit bounded-gap results versus gap 2 |
-| INF-09 | Perfect cuboid | Positive integer edges and all four diagonals | Open | Derive congruence constraints and primitive search |
+| INF-07 | Goldbach | Every even integer >= 4 is a sum of two primes | Open | [Finite survey](exact-arithmetic.md); review sieve barriers |
+| INF-08 | Twin primes | Infinitely many primes p with p+2 prime | Open | [Finite twin-prime survey](exact-arithmetic.md); audit bounded-gap results versus gap 2 |
+| INF-09 | Perfect cuboid | Positive integer edges and all four diagonals | Open | [Finite cuboid survey](exact-arithmetic.md); derive stronger constraints |
 | INF-10 | Navier–Stokes | Clay 3D existence/smoothness problem | External solution claim; acceptance pending | Audit official problem and candidate proof |
 | INF-11 | Birch–Swinnerton-Dyer | Clay elliptic-curve conjecture | Open | Isolate rank and leading coefficient statements |
 | INF-12 | Hodge | Clay rational Hodge classes conjecture | Open | Audit known dimensions and hypotheses |
