@@ -26,7 +26,7 @@ This holds over the entire real interval [1,N] under exact arithmetic; finite fl
 
 Let r_j=exp(-t_j). Initialize s_j=0. On scalar input x_n update s_j <- r_j(s_j+x_n). Then s_j=sum_{i=1}^n r_j^(n-i+1) x_i, by induction, so sum_j h_j s_j approximates sum_i x_i/(n-i+1). Track the same recurrence with input 1 to obtain a positive approximate normalizer. For vectors, maintain one state vector per node.
 
-If |x_i| <= B and the kernel has uniform relative error eps < 1 through age N, normalized outputs differ by at most 2B eps/(1-eps), by bounding numerator and denominator errors separately. This is a bound on weighted aggregation, not semantic recall. The cost is O(m) scalar work and storage per step (O(md) for vector dimension d). For a prescribed horizon m is fixed, but it grows with horizon/accuracy demands. No unlimited context claim.
+If |x_i| <= B and the kernel has uniform relative error eps < 1 through age N, normalized outputs differ by at most 2B eps/(1-eps), by bounding numerator and denominator errors separately. The [sharp normalized perturbation bound and reliability repair](../problems/ENG-01-harmonic-memory/reliability.md) improves the real-arithmetic bound to 2B eps/(1+sqrt(1-eps^2)), with sharpness over arbitrary positive base weights. This is a bound on weighted aggregation, not semantic recall. The cost is O(m) scalar work and storage per step (O(md) for vector dimension d). For a prescribed horizon m is fixed, but it grows with horizon/accuracy demands. No unlimited context claim.
 
 ## Euler irrationality
 
