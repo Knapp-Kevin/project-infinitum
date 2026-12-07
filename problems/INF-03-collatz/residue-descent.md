@@ -43,7 +43,7 @@ The depth-16 certified fraction is 63422/65536, approximately 96.7743%. All four
 - [Executable test](../../tests/collatz-residues.mjs)
 - [Observed evidence](../../research/evidence/inf-03-residues.json)
 
-Run from the repository root: `node tests/collatz-residues.mjs`. The same function bodies ran in a controlled JavaScript isolate using BigInt. Standalone Node execution not run.
+Run from the repository root: `node tests/collatz-residues.mjs`. The same function bodies ran in a controlled JavaScript isolate using BigInt. The committed source and test subsequently passed in standalone Node.js 22.16.0 after matching both Git blob hashes; see the [runtime receipt](../../research/evidence/inf-03-residues-node.json). Independent mathematical review remains outstanding.
 
 ## Return point
 
