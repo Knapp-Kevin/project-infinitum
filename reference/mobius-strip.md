@@ -48,4 +48,6 @@ Standalone Node execution has not been performed. No generated image is used as 
 
 ## INFINITUM identity
 
-A compact surface permits indefinite traversal and reverses local orientation after one circuit. This is a useful metaphor for research rotation and changed perspective, not a claim of an infinite surface or a literal representation of infinity. The current banner retains its planar infinity symbol. A future Möbius-based mark should be generated from the actual embedding above or checked against it; a visually twisted ribbon alone does not establish the necessary topology.
+A compact surface permits indefinite traversal and reverses local orientation after one circuit. This is a metaphor for continuous refinement, not a claim of an infinite surface or a literal representation of infinity.
+
+Construction and adversarial review belong to one process: investigate, derive, challenge, refine, and repeat as warranted. Changing perspective does not require abandoning the objective; criticism opposes error, not progress. Review findings feed the next constructive pass, and material revisions renew the relevant verification obligations. The metaphor does not require endless work on any individual problem, nor does it replace independent review. See the [research charter](../research/verification.md#research-charter). The current banner retains its planar infinity symbol. A future Möbius-based mark should be generated from the actual embedding above or checked against it; a visually twisted ribbon alone does not establish the necessary topology.
