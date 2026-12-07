@@ -72,6 +72,8 @@ The [Möbius banner qualification receipt](evidence/ref-mobius-banner.json) reco
 
 ENG-01: [reliability and normalization study](../problems/ENG-01-harmonic-memory/reliability.md) records a reproduced finite-input overflow defect and transactional repair, plus a sharp exact-arithmetic mean-error bound. [Exact-blob runtime receipt](evidence/eng-01-reliability.json) records three passing Node commands against the repaired source, including the original regression. This raises the recorded standalone experiment coverage to eight of fifteen test files, subject to their recorded source revisions. Full suite, independent review and roundoff certification remain outstanding.
 
+ENG-01 follow-up: [conditional recurrence roundoff analysis](../problems/ENG-01-harmonic-memory/roundoff.md) and [runtime receipt](evidence/eng-01-roundoff.json) cover 988 exact dyadic inequality comparisons, including gradual underflow. Two intentionally tiny-mass cases lack a usable normalized certificate. Nine of sixteen test files now have recorded standalone execution against their identified source revisions. Stored-parameter construction, outward numerical evaluation, independent review and full-suite qualification remain outstanding.
+
 ## Current release blockers
 
 - No complete independent lane reviews or formal-check receipts for local arguments.
