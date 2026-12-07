@@ -1,0 +1,85 @@
+{
+  "method": "Exact bounded integer residue enumeration and BigInt CRT counts in controlled JavaScript isolate; same function bodies; standalone Node not run",
+  "rows": [
+    {
+      "modulus": 64,
+      "prime": 2,
+      "primitive": 229376,
+      "faceOnly": 18432,
+      "full": 18432,
+      "allNonzero": 0,
+      "minDivisible": 2,
+      "evenPair8": true
+    },
+    {
+      "modulus": 9,
+      "prime": 3,
+      "primitive": 702,
+      "faceOnly": 162,
+      "full": 162,
+      "allNonzero": 0,
+      "minDivisible": 2
+    },
+    {
+      "modulus": 5,
+      "prime": 5,
+      "primitive": 124,
+      "faceOnly": 36,
+      "full": 36,
+      "allNonzero": 0,
+      "minDivisible": 1
+    },
+    {
+      "modulus": 7,
+      "prime": 7,
+      "primitive": 342,
+      "faceOnly": 78,
+      "full": 54,
+      "allNonzero": 0,
+      "minDivisible": 1
+    },
+    {
+      "modulus": 11,
+      "prime": 11,
+      "primitive": 1330,
+      "faceOnly": 150,
+      "full": 150,
+      "allNonzero": 0,
+      "minDivisible": 1
+    },
+    {
+      "modulus": 13,
+      "prime": 13,
+      "primitive": 2196,
+      "faceOnly": 348,
+      "full": 348,
+      "allNonzero": 96,
+      "minDivisible": 0
+    },
+    {
+      "modulus": 17,
+      "prime": 17,
+      "primitive": 4912,
+      "faceOnly": 1072,
+      "full": 816,
+      "allNonzero": 384,
+      "minDivisible": 0
+    },
+    {
+      "modulus": 19,
+      "prime": 19,
+      "primitive": 6858,
+      "faceOnly": 918,
+      "full": 486,
+      "allNonzero": 0,
+      "minDivisible": 1
+    }
+  ],
+  "crtModulus": "931170240",
+  "crtFullCount": "120165740730069811200",
+  "crtPrimitiveCount": "671850576222138497740308480",
+  "retainedFraction": 1.788578368210532e-7,
+  "witnessChecks": 9,
+  "invalidControls": 3,
+  "negativeTripleControls": 1
+}
