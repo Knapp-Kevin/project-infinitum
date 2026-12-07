@@ -140,6 +140,8 @@ The [complete research charter and verification protocol](research/verification.
 
 ## Evidence and proof standards
 
+The [publication qualification gate](research/publication-qualification.md) records the readiness criteria and current blockers for every research lane. Publication remains on hold until an independently reviewed, reproducible candidate is qualified and explicitly authorized by the owner.
+
 The [mathematical claim and verification protocol](research/verification.md) separates proof correctness, finite evidence, independent checking, novelty and acceptance. It also requires explicit treatment of counterexamples and rejected approaches.
 
 Each result should identify the exact statement, hypotheses, method, evidence, limitations and next unresolved obligation.
