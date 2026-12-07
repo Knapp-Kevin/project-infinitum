@@ -1,0 +1,52 @@
+{
+  "date": "2026-12-07",
+  "runtime": "Node.js v22.16.0",
+  "baselineCommit": "02c6f27cbf6e0713af78ff9917c3dbde53073bf0",
+  "baseline": {
+    "sourceBlob": "c45dbbf6bd190c1412c91bcae1e05594237974ee",
+    "testBlob": "9b08b6067be0ddbef8ae1615f3e2da91bf715eb0",
+    "regression": "PASS",
+    "reproducedDefect": "push(MAX_VALUE), push(MAX_VALUE), push(0) returned finite, Infinity, Infinity respectively; subsequent state remained corrupted."
+  },
+  "qualifiedBlobs": {
+    "src/harmonic-memory.mjs": "912c847c6b613becc08fa276ac38decadc383f2f",
+    "tests/harmonic-memory.mjs": "9b08b6067be0ddbef8ae1615f3e2da91bf715eb0",
+    "tests/harmonic-atomicity.mjs": "7e918d68008200c2c2299c2e54a1962012aef427",
+    "tests/harmonic-normalized-bound.mjs": "9c5fd440936faed30424bd74dbc2c6159178d3be"
+  },
+  "commands": [
+    "node tests/harmonic-memory.mjs",
+    "node tests/harmonic-atomicity.mjs",
+    "node tests/harmonic-normalized-bound.mjs"
+  ],
+  "results": {
+    "regression": {
+      "sampledAges": 19900,
+      "horizon": 1000000,
+      "nodes": 268,
+      "maxRelativeError": 0.0008563104994934179,
+      "maxAt": 1000000,
+      "exactArithmeticBound": 0.0012153108790199953,
+      "normalizedSequenceSteps": 256,
+      "maxMeanError": 0.0000014437537877998174,
+      "negativeControls": 4
+    },
+    "atomicity": {
+      "stateOverflowRejected": true,
+      "aggregateOverflowRejected": true,
+      "recoveryComparisons": 4,
+      "horizonPreserved": true,
+      "mutationIsolation": true,
+      "invalidKernelControls": 7,
+      "nonfiniteBoundRejected": true
+    },
+    "normalizedBound": {
+      "cases": 32768,
+      "equalities": 54,
+      "sharpWitness": true,
+      "strongerBoundRejected": true
+    }
+  },
+  "method": "Copied retrieved baseline source/test into isolated local directory, matched Git blob hashes using git hash-object, executed actual Node commands, repaired source and tests locally, matched new committed blobs by readback. All three commands exited zero.",
+  "limitations": "Targeted tests, not complete checkout or full suite. Exact rational bound checks do not establish a roundoff bound. Independent review and formal verification pending."
+}
