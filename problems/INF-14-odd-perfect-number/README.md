@@ -18,6 +18,6 @@ Euler's necessary form N=p^α m² with p≡α≡1 mod 4 and gcd(p,m)=1; Ochem an
 
 ## INFINITUM research
 
-Reconstruct Euler's form and verify necessary factor restrictions; no exhaustive search claimed.
+[Elementary necessary conditions](necessary-conditions.md): written reconstructions of Euler's form, Touchard's congruence, exact factor-chain implications and the exclusion of divisibility by 105. Independent review pending; no exhaustive search or nonexistence proof claimed.
 
 Add dated evidence, candidate proof artifacts and rejected approaches in this dossier; keep shared implementation and receipts linked rather than duplicated.
