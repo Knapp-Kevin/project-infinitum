@@ -164,6 +164,8 @@ This is a research ordering, not a forecast of when any conjecture will be solve
 
 ## Limitations and contribution
 
+[Repository hygiene and issue lifecycle](research/repository-hygiene.md): use issues for actionable work with explicit acceptance criteria, preserve long-lived mathematical questions in dossiers, and close resolved or accurately dispositioned issues with evidence.
+
 The project is experimental and private at initialization. No new open-problem solution, production-ready model, release, performance guarantee or license grant is claimed. No public-release authorization is implied.
 
 Contributions should preserve the canonical problem register, attach reproducible evidence, distinguish known work from new work, and document failed approaches when they establish useful boundaries. Maintain a tidy repository: one authoritative statement per problem, reusable source, focused tests and evidence bound to the relevant result.
