@@ -68,6 +68,8 @@ Licensing selection delegated by the owner on 2026-12-07: [MIT](../LICENSE) for 
 
 INF-16/17/18: [logic and Diophantine bridge](../reference/computation-and-diophantine.md) includes written proof-search and bounded polynomial arguments, with [exact-blob Node receipt](evidence/ref-diophantine-execution.json) for 375 instances and 90,687 assignments. [Rational H10 literature](../problems/INF-17-hilbert-tenth/rational-variant.md) documents recent claims separately. Independent mathematical review, full arithmetization and external proof audits remain outstanding.
 
+The [Möbius banner qualification receipt](evidence/ref-mobius-banner.json) records local generation, visual inspection and matching committed blobs for the new [banner](../assets/banner.svg) and [generator](../scripts/generate-banner.mjs). GitHub rendered reader acceptance remains outstanding.
+
 ## Current release blockers
 
 - No complete independent lane reviews or formal-check receipts for local arguments.
