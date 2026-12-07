@@ -20,6 +20,6 @@ Radó (1962), On Non-Computable Functions; [Busy Beaver Challenge](https://bbcha
 
 Cross-lane lead: the [odd perfect number research intake](../INF-14-odd-perfect-number/research.md) records an author-reported two-symbol, 24-state machine reduction. Audit the exact machine and theorem before interpreting any halting or Busy Beaver consequence.
 
-Specify alphabet, initial tape and halting convention before comparing records. No local enumeration yet.
+[24-state odd-perfect-number reduction audit](odd-perfect-reduction.md): primary Lean theorem and machine convention inspected; two local tape representations agreed through 100,000 steps, including the specified startup configuration. No halt observed within budget, not a nonhalting proof. Local Lean compilation and axiom audit pending. No local exhaustive enumeration yet.
 
 No new open-problem solution claimed. Add dated evidence, candidate proof artifacts and rejected approaches in this dossier; keep shared implementation and receipts linked rather than duplicated.
