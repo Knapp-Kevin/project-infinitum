@@ -1,0 +1,45 @@
+{
+  "method": "Controlled JS isolate execution of same function bodies, binary64; standalone Node invocation not run; no roundoff certificate",
+  "momentChecks": 72,
+  "cases": [
+    {
+      "N": 1000000,
+      "eps": 0.001,
+      "p": 3,
+      "delta": 0.5,
+      "panels": 60,
+      "states": 180,
+      "bound": 0.0005953456333705358,
+      "maxObservedError": 0.0002515156940687824,
+      "at": 1000000,
+      "checked": 19900
+    },
+    {
+      "N": 1000000,
+      "eps": 0.000001,
+      "p": 5,
+      "delta": 0.5,
+      "panels": 79,
+      "states": 395,
+      "bound": 6.209233377771609e-7,
+      "maxObservedError": 2.5016536864264083e-7,
+      "at": 1000000,
+      "checked": 19900
+    },
+    {
+      "N": 1000000,
+      "eps": 1e-9,
+      "p": 7,
+      "delta": 0.5,
+      "panels": 97,
+      "states": 679,
+      "bound": 6.512735954008219e-10,
+      "maxObservedError": 2.500176732311843e-10,
+      "at": 1000000,
+      "checked": 19900
+    }
+  ],
+  "negativeControls": 3,
+  "lowerBoundControls": 4,
+  "lowerBoundAtMillion": 4
+}
