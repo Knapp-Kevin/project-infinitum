@@ -18,6 +18,8 @@ Initial reference intake only. A dated search for the latest publications, candi
 
 ## INFINITUM research
 
+[Fundamental limits of harmonic recurrent memory](limitations.md) establishes two written impossibility arguments: a finite stable exponential mixture cannot maintain uniformly bounded relative error below 1 for all ages, and no finite-dimensional linear time-invariant system realizes the exact harmonic kernel. Independent and formal review remain outstanding.
+
 [Implementation](../../src/harmonic-memory.mjs); [test](../../tests/harmonic-memory.mjs); [receipt](../../research/evidence/eng-01.json). Extend to vectors and compare against baselines. No LLM task accuracy established.
 
 Add dated evidence, candidate proof artifacts and rejected approaches in this dossier; keep shared implementation and receipts linked rather than duplicated.
