@@ -25,6 +25,7 @@ Connections between these tracks are hypotheses to test, not assumptions. An irr
 
 - [Quick start](#quick-start)
 - [Research portfolio](#research-portfolio)
+- [Mathematical subject index](reference/README.md)
 - [Current engineering result](#current-engineering-result)
 - [Repository guide](#repository-guide)
 - [Evidence and proof standards](#evidence-and-proof-standards)
@@ -35,7 +36,7 @@ Connections between these tracks are hypotheses to test, not assumptions. An irr
 
 ### Explore the mathematics
 
-Start with the [problem register](research/problems.md) and follow the stable problem ID to its [dedicated dossier](problems/README.md). Each entry distinguishes an unresolved question, external proof announcement, established impossibility or engineering investigation. Then read the [harmonic memory derivation](research/harmonic-memory.md) or the [proof reconstructions](research/established-limits.md). A successful first reading should let you identify one precise theorem statement, its status, and the next missing proof obligation.
+Browse the [mathematical subject index](reference/README.md) by discipline, or start with the [problem register](research/problems.md) and follow the stable problem ID to its [dedicated dossier](problems/README.md). Each entry distinguishes an unresolved question, external proof announcement, established impossibility or engineering investigation. Then read the [harmonic memory derivation](research/harmonic-memory.md) or the [proof reconstructions](research/established-limits.md). A successful first reading should let you identify one precise theorem statement, its status, and the next missing proof obligation.
 
 ### Reproduce the engineering experiment
 
@@ -96,6 +97,7 @@ The underlying exponential-sum technique is established prior art, including [Be
 |---|---|
 | [research/problems.md](research/problems.md) | Canonical research index; links to every dedicated dossier |
 | [problems/](problems/README.md) | Dedicated problem spaces, literature, attempts and proof artifacts |
+| [reference/](reference/README.md) | Cross-disciplinary subject navigation and [machine-readable associations](reference/subjects.json) |
 | [research/harmonic-memory.md](research/harmonic-memory.md) | Derivations, assumptions and error bounds |
 | [research/exact-arithmetic.md](research/exact-arithmetic.md) | Exact rational enclosure and bounded integer surveys |
 | [research/established-limits.md](research/established-limits.md) | Known impossibility proof reconstructions and necessary conditions |
