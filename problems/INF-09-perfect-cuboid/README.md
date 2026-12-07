@@ -18,6 +18,8 @@ Initial reference intake only. A dated search for the latest publications, candi
 
 ## INFINITUM research
 
+[Congruence sieve and its limits](congruence-sieve.md): eight exact prime-power residue enumerations and a Chinese remainder theorem count retain about one in 5.59 million locally primitive triples. A constructive family demonstrates why any finite collection of raw modular square tests remains insufficient to prove nonexistence.
+
 [Experiment](../../src/integer-surveys.mjs); [receipt](../../research/evidence/integer-surveys.json). Search primitive parametrizations; do not infer nonexistence from finite cutoff.
 
 No new open-problem solution claimed. Add dated evidence, candidate proof artifacts and rejected approaches in this dossier; keep shared implementation and receipts linked rather than duplicated.
