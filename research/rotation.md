@@ -4,7 +4,7 @@ Research is a portfolio, not a delivery queue. Prefer a tractable unanswered que
 
 When rotating, record the result, evidence boundary, failed or unproductive approach, and exact next question. Prefer primary literature and existing open proof artifacts; reproduce or critique established work rather than claim priority. Do not generate empty tasks or inflate scope just to report activity.
 
-Before preparing a public candidate, consult the [publication qualification gate and lane audit](publication-qualification.md). Qualification work may take precedence over new research when it resolves a concrete evidence gap.
+Before preparing a public candidate, consult the [publication qualification gate and lane audit](publication-qualification.md). Qualification work may take precedence over new research when it resolves a concrete evidence gap. Research scope has no numerical ceiling: admit useful new theorems, conjectures, foundational references and engineering investigations when they have a distinct contribution, precise scope and an appropriate evidence plan. Qualification applies to a frozen publication candidate, not as a ban on exploration.
 
 ## Current checkpoint
 
