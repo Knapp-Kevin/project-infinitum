@@ -110,6 +110,8 @@ The underlying exponential-sum technique is established prior art, including [Be
 
 ## Evidence and proof standards
 
+The [mathematical claim and verification protocol](research/verification.md) separates proof correctness, finite evidence, independent checking, novelty and acceptance. It also requires explicit treatment of counterexamples and rejected approaches.
+
 Each result should identify the exact statement, hypotheses, method, evidence, limitations and next unresolved obligation.
 
 - **Established external result:** attributed to its source.
