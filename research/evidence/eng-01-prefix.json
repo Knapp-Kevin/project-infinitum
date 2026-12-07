@@ -1,0 +1,105 @@
+{
+  "method": "Exact BigInt arithmetic in controlled JS isolate, same function bodies; standalone Node invocation not run",
+  "orders": 16,
+  "exactCoefficients": 272,
+  "strictNextGaps": 16,
+  "negativeControls": 1,
+  "rows": [
+    {
+      "order": 1,
+      "matchedCoefficients": 2,
+      "nextCoefficient": "1/4",
+      "nextGap": "1/12"
+    },
+    {
+      "order": 2,
+      "matchedCoefficients": 4,
+      "nextCoefficient": "7/36",
+      "nextGap": "1/180"
+    },
+    {
+      "order": 3,
+      "matchedCoefficients": 6,
+      "nextCoefficient": "57/400",
+      "nextGap": "1/2800"
+    },
+    {
+      "order": 4,
+      "matchedCoefficients": 8,
+      "nextCoefficient": "1633/14700",
+      "nextGap": "1/44100"
+    },
+    {
+      "order": 5,
+      "matchedCoefficients": 10,
+      "nextCoefficient": "5773/63504",
+      "nextGap": "1/698544"
+    },
+    {
+      "order": 6,
+      "matchedCoefficients": 12,
+      "nextCoefficient": "65675/853776",
+      "nextGap": "1/11099088"
+    },
+    {
+      "order": 7,
+      "matchedCoefficients": 14,
+      "nextCoefficient": "11778623/176679360",
+      "nextGap": "1/176679360"
+    },
+    {
+      "order": 8,
+      "matchedCoefficients": 16,
+      "nextCoefficient": "9743347/165636900",
+      "nextGap": "1/2815827300"
+    },
+    {
+      "order": 9,
+      "matchedCoefficients": 18,
+      "nextCoefficient": "124416021/2363904400",
+      "nextGap": "1/44914183600"
+    },
+    {
+      "order": 10,
+      "matchedCoefficients": 20,
+      "nextCoefficient": "11378259845/238943456752",
+      "nextGap": "1/716830370256"
+    },
+    {
+      "order": 11,
+      "matchedCoefficients": 22,
+      "nextCoefficient": "21636274201/497634306624",
+      "nextGap": "1/11445589052352"
+    },
+    {
+      "order": 12,
+      "matchedCoefficients": 24,
+      "nextCoefficient": "1462491934467/36562298361680",
+      "nextGap": "1/182811491808400"
+    },
+    {
+      "order": 13,
+      "matchedCoefficients": 26,
+      "nextCoefficient": "36057493453333/973552323240000",
+      "nextGap": "1/2920656969720000"
+    },
+    {
+      "order": 14,
+      "matchedCoefficients": 28,
+      "nextCoefficient": "55494537777931/1609341595560000",
+      "nextGap": "1/46670906271240000"
+    },
+    {
+      "order": 15,
+      "matchedCoefficients": 30,
+      "nextCoefficient": "776175645514529/24061445010950400",
+      "nextGap": "1/745904795339462400"
+    },
+    {
+      "order": 16,
+      "matchedCoefficients": 32,
+      "nextCoefficient": "361297635242552099/11922821963004219300",
+      "nextGap": "1/11922821963004219300"
+    }
+  ]
+}
