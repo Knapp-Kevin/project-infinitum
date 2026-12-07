@@ -30,6 +30,8 @@ Limits, series, integration, convergence and differential equations.
 
 Polynomial equations, fields, extensions, groups and algebraic structures.
 
+- [Prime-degree permutation generation and derived groups](../problems/INF-20-general-quintic/explicit-obstruction.md) (foundational theorem reconstruction and exact finite checks).
+
 - [INF-09: Perfect cuboid](../problems/INF-09-perfect-cuboid/README.md)
 - [INF-11: Birch–Swinnerton-Dyer](../problems/INF-11-birch-swinnerton-dyer/README.md)
 - [INF-12: Hodge](../problems/INF-12-hodge/README.md)
