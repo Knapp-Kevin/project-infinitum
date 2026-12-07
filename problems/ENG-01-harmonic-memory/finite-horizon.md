@@ -42,6 +42,8 @@ The theorem excludes a separate direct-feedthrough term; that convention changes
 
 [Source](../../src/harmonic-prefix.mjs), [test](../../tests/harmonic-prefix.mjs), [evidence](../../research/evidence/eng-01-prefix.json). The check uses rational moment recurrences from shifted Legendre polynomials, avoiding irrational node rounding. Finite checks support examples only; the universal argument is above.
 
+The additional gap formula used in the experiment is 1/((2m+1) binom(2m,m)^2). To see why, the shifted Legendre polynomial L_m(t)=P_m(2t-1) has leading coefficient binom(2m,m), and its squared integral on [0,1] is 1/(2m+1), by the classical Legendre norm on [-1,1] and change of variables. The monic node polynomial is p=L_m/binom(2m,m). Therefore the gap equals the integral of p², giving the formula. See [DLMF Table 18.3.1](https://dlmf.nist.gov/18.3). The recurrence follows by multiplying L_m(r_j)=0 by w_j r_j^q and summing over nodes; its initial m moments are known exactly. The experiment checks orders 1 through 16, comprising 272 matched coefficients (including the supplied initial moments), 16 strict next gaps and one invalid-order control. It is not a formal proof or a numerical state-space implementation.
+
 ## Prior art
 
 - [NIST DLMF §3.5(v), Gauss quadrature](https://dlmf.nist.gov/3.5.v).
