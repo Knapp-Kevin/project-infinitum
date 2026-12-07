@@ -18,6 +18,8 @@ Initial reference intake only. A dated search for the latest publications, candi
 
 ## INFINITUM research
 
+[Transactional reliability and sharp normalization bound](reliability.md): reproduced and corrected finite-input overflow corruption; rejected updates preserve state and accepted-sample count. Original numerical regression, new rollback controls and 32,768 exact rational bound checks passed in Node. The sharp universal real-arithmetic mean-error bound is approximately half the earlier bound at the baseline tolerance. Independent review and recurrence roundoff certification remain outstanding.
+
 [Tighter approximate dimension bounds](tighter-bounds.md): exact BigInt rank certificates and a reproduction of logarithmic trapezoidal quadrature narrow the one-million-position, 0.1% tolerance interval to 11–38 states. The optimum, independent review and numerical roundoff certification remain open.
 
 [Approximate dimension bounds](approximate-dimension.md): written arguments establish logarithmic state growth in horizon at fixed relative tolerance below 1/5. A higher-order Gaussian panel experiment uses 180 terms at one million ages with a tighter error ceiling than the original 268-term midpoint baseline. Exact constants, independent review and roundoff certification remain outstanding.
