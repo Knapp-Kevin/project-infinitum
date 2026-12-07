@@ -18,6 +18,8 @@ Initial reference intake only. A dated search for the latest publications, candi
 
 ## INFINITUM research
 
+[Recurrence roundoff, including gradual underflow](roundoff.md): conditional absolute error bounds for stored binary64 parameters and accepted updates, with 988 exact dyadic checks in Node. At a million steps and 268 nodes the normal-mass roundoff scale is approximately 8.883e-10 times the input bound. Stored-parameter approximation, outward evaluation and independent review remain outstanding; this is not yet an end-to-end certificate.
+
 [Transactional reliability and sharp normalization bound](reliability.md): reproduced and corrected finite-input overflow corruption; rejected updates preserve state and accepted-sample count. Original numerical regression, new rollback controls and 32,768 exact rational bound checks passed in Node. The sharp universal real-arithmetic mean-error bound is approximately half the earlier bound at the baseline tolerance. Independent review and recurrence roundoff certification remain outstanding.
 
 [Tighter approximate dimension bounds](tighter-bounds.md): exact BigInt rank certificates and a reproduction of logarithmic trapezoidal quadrature narrow the one-million-position, 0.1% tolerance interval to 11–38 states. The optimum, independent review and numerical roundoff certification remain open.
