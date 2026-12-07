@@ -18,6 +18,6 @@ Initial reference intake only. A dated search for the latest publications, candi
 
 ## INFINITUM research
 
-Specify hypotheses separately for first and second incompleteness; distinguish truth, provability and consistency.
+[Computability bridge and scope audit](../../reference/computation-and-diophantine.md#1-why-proof-search-cannot-decide-every-halting-question) distinguishes consistency from Sigma_1-soundness, gives the proof-search obstruction and sources the Gödel–Rosser and second-theorem assumptions. This is not a reconstruction of the full incompleteness proofs.
 
 Add dated evidence, candidate proof artifacts and rejected approaches in this dossier; keep shared implementation and receipts linked rather than duplicated.
