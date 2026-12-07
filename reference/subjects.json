@@ -1,0 +1,106 @@
+{
+  "schema_version": 1,
+  "scope": "Manually curated subject-to-problem associations. No proof dependencies or status claims.",
+  "canonical_registry": "research/problems.md",
+  "subjects": [
+    {
+      "id": "number-theory",
+      "title": "Number theory",
+      "description": "Integers, primes, divisibility, arithmetic functions and Diophantine equations.",
+      "problem_ids": [
+        "INF-01",
+        "INF-03",
+        "INF-05",
+        "INF-07",
+        "INF-08",
+        "INF-09",
+        "INF-11",
+        "INF-14",
+        "INF-15"
+      ]
+    },
+    {
+      "id": "analysis",
+      "title": "Analysis",
+      "description": "Limits, series, integration, convergence and differential equations.",
+      "problem_ids": [
+        "INF-01",
+        "INF-05",
+        "INF-10",
+        "INF-13",
+        "ENG-01"
+      ]
+    },
+    {
+      "id": "algebra",
+      "title": "Algebra",
+      "description": "Polynomial equations, fields, extensions, groups and algebraic structures.",
+      "problem_ids": [
+        "INF-09",
+        "INF-11",
+        "INF-12",
+        "INF-15",
+        "INF-19",
+        "INF-20"
+      ]
+    },
+    {
+      "id": "geometry-topology",
+      "title": "Geometry and topology",
+      "description": "Geometric constructions, spaces, manifolds and invariants.",
+      "problem_ids": [
+        "INF-09",
+        "INF-12",
+        "INF-19",
+        "INF-21"
+      ]
+    },
+    {
+      "id": "logic-set-theory",
+      "title": "Logic and set theory",
+      "description": "Axioms, formal systems, cardinality, independence and proof.",
+      "problem_ids": [
+        "INF-06",
+        "INF-16",
+        "INF-17",
+        "INF-18"
+      ]
+    },
+    {
+      "id": "computation",
+      "title": "Computability and complexity",
+      "description": "Algorithms, termination, reductions, resources and decidability.",
+      "problem_ids": [
+        "INF-02",
+        "INF-03",
+        "INF-04",
+        "INF-16",
+        "INF-17",
+        "INF-18"
+      ]
+    },
+    {
+      "id": "mathematical-physics",
+      "title": "Mathematical physics",
+      "description": "Continuous dynamics, field theory and geometric flows.",
+      "problem_ids": [
+        "INF-10",
+        "INF-13",
+        "INF-21"
+      ]
+    },
+    {
+      "id": "numerical-methods",
+      "title": "Numerical methods",
+      "description": "Exact arithmetic, interval bounds, finite enumeration and approximation.",
+      "problem_ids": [
+        "INF-01",
+        "INF-03",
+        "INF-07",
+        "INF-08",
+        "INF-09",
+        "ENG-01"
+      ]
+    }
+  ]
+}
