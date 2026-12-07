@@ -18,6 +18,6 @@ Abel (1824), impossibility of a general radical solution; Galois theory and the 
 
 ## INFINITUM research
 
-Reconstruct equivalence between solvability by radicals and solvable Galois groups in characteristic zero. Some individual quintics are solvable by radicals.
+[Written derivation](explicit-obstruction.md) and [exact Node/SymPy evidence](../../research/evidence/inf-20-quintic-groups.json): the polynomial x^5-4x+2 has Galois group S5, whose derived series does not terminate at the identity. Some individual quintics are solvable by radicals. Independent review and reconstruction of the general radical-solvability criterion remain outstanding.
 
 Add dated evidence, candidate proof artifacts and rejected approaches in this dossier; keep shared implementation and receipts linked rather than duplicated.
