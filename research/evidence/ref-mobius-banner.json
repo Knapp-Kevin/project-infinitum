@@ -1,19 +1,52 @@
 {
   "date": "2026-12-07",
   "generator": "scripts/generate-banner.mjs",
-  "generatorBlob": "0e1e0f7d68897b86057fbd05a6b25dd83e6d3979",
+  "generatorBlob": "7af598ca7f68617fd6c0f09ec44bc502179e4b3f",
   "asset": "assets/banner.svg",
-  "assetBlob": "2f83d724de1a8f04414879f81825a9a228ae27fa",
-  "assetCommit": "bf334392b6464488e63d662d67a5a197dee37838",
+  "assetBlob": "3b519d27f509b979225ee0b90a06c0f02a9ae5c0",
+  "assetCommit": "8951cd9c9764294ca6f9f33e3138b6f49b0c1b7c",
   "runtime": "Node.js v22.16.0",
   "command": "node scripts/generate-banner.mjs",
+  "geometry": {
+    "R": 1.7,
+    "w": 0.38,
+    "phase": 0.45,
+    "B": 0.65,
+    "tilt": 0.1,
+    "longitudinal": 160,
+    "transverse": 8,
+    "tiles": 1280,
+    "seamSamples": 1449,
+    "seamTolerance": 1e-12
+  },
   "render": {
     "renderer": "CairoSVG 2.8.2",
     "width": 1200,
     "height": 300,
-    "inspection": "Local PNG inspected visually: full text, rounded navy banner, shaded single-loop Möbius surface within right panel."
+    "inspection": "Eight candidate projections compared locally; final full banner inspected. Visible overpass and underpass, highlighted ribbon boundary, no text clipping."
   },
-  "tiles": 960,
-  "readback": "Both Git blobs matched the exact locally generated source and rendered asset.",
-  "limitations": "Orthographic finite mesh with centroid depth sorting and approximate shading, not a proof of topology. GitHub browser render and independent editorial acceptance not run."
+  "readback": "Both committed Git blobs match local source and locally rendered SVG.",
+  "limitations": "Finite mesh, centroid depth sorting and approximate shading. GitHub browser acceptance and owner approval pending.",
+  "superseded": {
+    "reason": "Owner rejected previous ring-like projection as visually misleading.",
+    "receipt": {
+      "date": "2026-12-07",
+      "generator": "scripts/generate-banner.mjs",
+      "generatorBlob": "0e1e0f7d68897b86057fbd05a6b25dd83e6d3979",
+      "asset": "assets/banner.svg",
+      "assetBlob": "2f83d724de1a8f04414879f81825a9a228ae27fa",
+      "assetCommit": "bf334392b6464488e63d662d67a5a197dee37838",
+      "runtime": "Node.js v22.16.0",
+      "command": "node scripts/generate-banner.mjs",
+      "render": {
+        "renderer": "CairoSVG 2.8.2",
+        "width": 1200,
+        "height": 300,
+        "inspection": "Local PNG inspected visually: full text, rounded navy banner, shaded single-loop Möbius surface within right panel."
+      },
+      "tiles": 960,
+      "readback": "Both Git blobs matched the exact locally generated source and rendered asset.",
+      "limitations": "Orthographic finite mesh with centroid depth sorting and approximate shading, not a proof of topology. GitHub browser render and independent editorial acceptance not run."
+    }
+  }
 }
