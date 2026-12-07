@@ -130,6 +130,7 @@ Our research motto is a practical commitment: pursue interesting questions freel
 - Build on what is known.
 - Make knowledge reproducible.
 - Invite independent scrutiny.
+- Change perspective without losing direction.
 - Respect the limits of the result.
 - Preserve negative knowledge.
 - Rotate without abandoning.
