@@ -1,0 +1,13 @@
+{
+  "method": "Exact BigInt rational arithmetic in tool isolate; same function bodies as committed source and test; standalone Node invocation not run",
+  "n": "1024",
+  "logTerms": 32,
+  "lowerOutward": "0.577215585428680739",
+  "upperOutward": "0.577215744374400141",
+  "excludedThrough": 4862,
+  "candidate": [
+    "2807",
+    "4863"
+  ],
+  "controls": 4
+}
