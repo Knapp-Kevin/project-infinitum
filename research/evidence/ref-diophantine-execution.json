@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-07",
+  "sourceCommit": "cfd53b8aa492bf8ec0dde20b370f93c4701b17d4",
+  "path": "tests/diophantine-execution.mjs",
+  "gitBlob": "c2e09fbeb989ac745b6bfee43c1b7b8152eeb3d2",
+  "sha256": "c55022144f3b458047027b22a06294da831db4413c65c28bbb12c736012584fb",
+  "runtime": "Node.js v22.16.0",
+  "command": "node tests/diophantine-execution.mjs",
+  "exitCode": 0,
+  "programs": 75,
+  "instances": 375,
+  "assignments": 90687,
+  "accepting": 111,
+  "controls": 8,
+  "method": "Executed isolated local file, exact BigInt polynomial evaluation; git hash-object matched committed blob by readback. Not a full checkout, independent review, or formal proof check."
+}
