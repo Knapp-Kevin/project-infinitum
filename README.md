@@ -30,6 +30,7 @@ Connections between these tracks are hypotheses to test, not assumptions. An irr
 - [Mathematical subject index](reference/README.md)
 - [Current engineering result](#current-engineering-result)
 - [Repository guide](#repository-guide)
+- [Research charter](#research-charter)
 - [Evidence and proof standards](#evidence-and-proof-standards)
 - [Research roadmap](#research-roadmap)
 - [Limitations and contribution](#limitations-and-contribution)
@@ -114,6 +115,25 @@ The underlying exponential-sum technique is established prior art, including [Be
 | [src/euler-interval.mjs](src/euler-interval.mjs) and [tests/euler-interval.mjs](tests/euler-interval.mjs) | Exact rational arithmetic experiment |
 | [src/integer-surveys.mjs](src/integer-surveys.mjs) and [tests/integer-surveys.mjs](tests/integer-surveys.mjs) | Finite integer investigations |
 | [assets/](assets/) | Original project presentation graphics |
+
+## Research charter
+
+Our research motto is a practical commitment: pursue interesting questions freely, but let the quality of the evidence govern every claim. These principles apply to both human and AI-assisted investigations.
+
+- Let curiosity lead.
+- Serve truth, not the desired result.
+- Define before deriving.
+- Seek disproof before declaring success.
+- Distinguish proof from evidence.
+- Build on what is known.
+- Make knowledge reproducible.
+- Invite independent scrutiny.
+- Respect the limits of the result.
+- Preserve negative knowledge.
+- Rotate without abandoning.
+- Correct the record openly.
+
+The [complete research charter and verification protocol](research/verification.md#research-charter) explains each principle and how to apply it. It is a living document, not a fixed enumeration or a substitute for sound judgment.
 
 ## Evidence and proof standards
 
