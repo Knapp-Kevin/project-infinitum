@@ -1,0 +1,45 @@
+{
+  "date": "2026-12-07",
+  "reviewedCommit": "d842c4f2bd21510af6c14b9cc3b94f9fba9c0042",
+  "runtime": "Node.js v22.16.0",
+  "method": "Retrieved source and test text copied to an isolated local directory; git hash-object matched all listed upstream blobs before execution. Not a full checkout, independent review or mathematical proof verification.",
+  "exitCode": 0,
+  "path": "tests/collatz-residues.mjs",
+  "gitBlobs": {
+    "src/collatz-residues.mjs": "b9a856b78e66aee9c40b79249aa5c362dcdd4931",
+    "tests/collatz-residues.mjs": "38e4b32fe238e7f56ddaa5283a0356f0f8625ad1"
+  },
+  "command": "node tests/collatz-residues.mjs",
+  "results": {
+    "rows": [
+      {
+        "depth": 4,
+        "total": 16,
+        "certified": 13,
+        "unresolved": 3
+      },
+      {
+        "depth": 8,
+        "total": 256,
+        "certified": 237,
+        "unresolved": 19
+      },
+      {
+        "depth": 12,
+        "total": 4096,
+        "certified": 3870,
+        "unresolved": 226
+      },
+      {
+        "depth": 16,
+        "total": 65536,
+        "certified": 63422,
+        "unresolved": 2114
+      }
+    ],
+    "allOddClassUnresolvedAtEveryTestedDepth": true,
+    "affineWitnessChecks": 58,
+    "partitionCheckedAtDepth": 8,
+    "invalidControls": 1
+  }
+}
