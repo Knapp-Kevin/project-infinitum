@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-07",
+  "reviewedCommit": "d842c4f2bd21510af6c14b9cc3b94f9fba9c0042",
+  "runtime": "Node.js v22.16.0",
+  "method": "Retrieved source and test text copied to an isolated local directory; git hash-object matched all listed upstream blobs before execution. Not a full checkout, independent review or mathematical proof verification.",
+  "exitCode": 0,
+  "path": "tests/cuboid-congruences.mjs",
+  "gitBlobs": {
+    "src/cuboid-congruences.mjs": "428f8e13c4e22d125ca907846d900957a45ca862",
+    "tests/cuboid-congruences.mjs": "729b871b1ddddae194045182ccfc1cb9a67e07b4"
+  },
+  "command": "node tests/cuboid-congruences.mjs",
+  "results": {
+    "moduli": [
+      64,
+      9,
+      5,
+      7,
+      11,
+      13,
+      17,
+      19
+    ],
+    "fullCounts": [
+      18432,
+      162,
+      36,
+      54,
+      150,
+      348,
+      816,
+      486
+    ],
+    "crtModulus": "931170240",
+    "crtFullCount": "120165740730069811200",
+    "crtPrimitiveCount": "671850576222138497740308480",
+    "retainedFraction": 1.788578368210532e-7,
+    "witnessChecks": 9,
+    "invalidControls": 3,
+    "negativeTripleControls": 1
+  }
+}
