@@ -71,7 +71,7 @@ Licensing selection delegated by the owner on 2026-12-07: [MIT](../LICENSE) for 
 - No complete independent lane reviews or formal-check receipts for local arguments.
 - Most tests have only controlled-isolate evidence; full clean-checkout qualification NOT_RUN.
 - Full current source, external-link, local-anchor, and reference coverage audit incomplete.
-- No repository license or approved publication/citation release metadata observed in the baseline tree. Rights, full history privacy audit and rendered reader acceptance NOT_RUN.
+- MIT license and provenance notice now present. Approved publication/citation release metadata, rights audit, full history privacy audit and rendered reader acceptance remain outstanding.
 - Owner publication authorization not given. Visibility remains private.
 
 See [verification protocol](verification.md), [research rotation](rotation.md), and [repository hygiene](repository-hygiene.md).
