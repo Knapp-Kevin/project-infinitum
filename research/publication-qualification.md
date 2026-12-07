@@ -66,6 +66,8 @@ INF-20: [explicit quintic obstruction](../problems/INF-20-general-quintic/explic
 
 Licensing selection delegated by the owner on 2026-12-07: [MIT](../LICENSE) for original project software and associated documentation, subject to rights held by contributors. [Provenance notice](../NOTICE.md) distinguishes linked external works and unresolved redistribution rights. License text committed; full rights audit still required.
 
+INF-16/17/18: [logic and Diophantine bridge](../reference/computation-and-diophantine.md) includes written proof-search and bounded polynomial arguments, with [exact-blob Node receipt](evidence/ref-diophantine-execution.json) for 375 instances and 90,687 assignments. [Rational H10 literature](../problems/INF-17-hilbert-tenth/rational-variant.md) documents recent claims separately. Independent mathematical review, full arithmetization and external proof audits remain outstanding.
+
 ## Current release blockers
 
 - No complete independent lane reviews or formal-check receipts for local arguments.
