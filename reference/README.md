@@ -41,6 +41,8 @@ Polynomial equations, fields, extensions, groups and algebraic structures.
 
 Geometric constructions, spaces, manifolds and invariants.
 
+- [Möbius strip: construction and topology](mobius-strip.md) (foundational reference, with mesh experiment).
+
 - [INF-09: Perfect cuboid](../problems/INF-09-perfect-cuboid/README.md)
 - [INF-12: Hodge](../problems/INF-12-hodge/README.md)
 - [INF-19: Squaring the circle](../problems/INF-19-squaring-circle/README.md)
