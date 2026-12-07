@@ -23,7 +23,7 @@ The project combines a reusable reference library, mathematical research, numeri
 
 Connections between these tracks are hypotheses to test, not assumptions. An irrationality proof, for example, would not automatically improve a neural network.
 
-The project's mathematical identity also invites exploration of the [Möbius strip](reference/mobius-strip.md), a compact nonorientable surface that symbolizes continuous refinement through constructive work and adversarial review. Its construction, proofs and mesh experiment are documented in the reference library.
+The banner depicts a three-dimensional projection of the [Möbius strip](reference/mobius-strip.md), a compact nonorientable surface that symbolizes continuous refinement through constructive work and adversarial review. Its construction, proofs, mesh experiment and reproducible banner generator are documented in the reference library.
 
 ## Contents
 
