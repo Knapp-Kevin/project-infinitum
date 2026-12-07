@@ -1,0 +1,40 @@
+{
+  "method": "BigInt affine arithmetic and complete residue partition in controlled JS isolate; same function bodies as source and test; standalone Node not run",
+  "rows": [
+    {
+      "depth": 4,
+      "total": 16,
+      "certified": 13,
+      "unresolved": 3,
+      "certifiedFraction": 0.8125,
+      "allOddClassUnresolved": true
+    },
+    {
+      "depth": 8,
+      "total": 256,
+      "certified": 237,
+      "unresolved": 19,
+      "certifiedFraction": 0.92578125,
+      "allOddClassUnresolved": true
+    },
+    {
+      "depth": 12,
+      "total": 4096,
+      "certified": 3870,
+      "unresolved": 226,
+      "certifiedFraction": 0.94482421875,
+      "allOddClassUnresolved": true
+    },
+    {
+      "depth": 16,
+      "total": 65536,
+      "certified": 63422,
+      "unresolved": 2114,
+      "certifiedFraction": 0.967742919921875,
+      "allOddClassUnresolved": true
+    }
+  ],
+  "affineWitnessChecks": 58,
+  "partitionCheckedAtDepth": 8,
+  "invalidControls": 1
+}
