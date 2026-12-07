@@ -44,7 +44,7 @@ A rectangular triangulation is glued with either a reversed seam or an ordinary 
 - [Executable mesh experiment](../tests/mobius-topology.mjs)
 - [Observed evidence](../research/evidence/ref-mobius.json)
 
-Standalone Node execution has not been performed. No generated image is used as evidence of topology.
+The committed experiment subsequently passed in standalone Node.js 22.16.0 after matching its Git blob hash; see the [runtime receipt](../research/evidence/ref-mobius-node.json). This is not independent review or continuous proof verification. No generated image is used as evidence of topology.
 
 ## INFINITUM identity
 
