@@ -23,6 +23,8 @@ The project combines a reusable reference library, mathematical research, numeri
 
 Connections between these tracks are hypotheses to test, not assumptions. An irrationality proof, for example, would not automatically improve a neural network.
 
+The project's mathematical identity also invites exploration of the [Möbius strip](reference/mobius-strip.md), a compact nonorientable surface that illustrates how continuous exploration can reverse perspective. Its construction, proofs and mesh experiment are documented in the reference library.
+
 ## Contents
 
 - [Quick start](#quick-start)
