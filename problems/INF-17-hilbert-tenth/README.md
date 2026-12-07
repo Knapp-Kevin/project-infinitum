@@ -14,7 +14,7 @@ Davis–Putnam–Robinson–Matiyasevich theorem; Matiyasevich (1970), Enumerabl
 
 ## Research and candidate solutions
 
-Initial reference intake only. A dated search for the latest publications, candidate proofs and independent evaluations is pending. Historical references above are starting points, not an assertion of recency or completeness.
+[Rational variant literature intake (2026-12-07)](rational-variant.md) distinguishes the established integer theorem from recent external manuscripts claiming rational undecidability. [DPRM formalization](https://lmcs.episciences.org/9153), 2022, is an external proof artifact; no local Coq compilation.
 
 ## INFINITUM research
 
