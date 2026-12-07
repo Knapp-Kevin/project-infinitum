@@ -1,0 +1,124 @@
+{
+  "method": "Controlled JS isolate execution of same function bodies; BigInt outward-rounded rank certificate; binary64 approximation samples, no roundoff certificate; standalone Node not run",
+  "certificates": [
+    {
+      "rank": 11,
+      "horizon": "998001",
+      "roots": [
+        3,
+        5,
+        9,
+        17,
+        31,
+        55,
+        97,
+        175,
+        313,
+        559,
+        999
+      ],
+      "epsilonDenominator": "1000",
+      "upperBoundCeiling": "962",
+      "certified": true
+    },
+    {
+      "rank": 18,
+      "horizon": "998001",
+      "roots": [
+        3,
+        5,
+        7,
+        9,
+        11,
+        17,
+        23,
+        33,
+        47,
+        65,
+        91,
+        129,
+        181,
+        255,
+        359,
+        505,
+        709,
+        999
+      ],
+      "epsilonDenominator": "1000000",
+      "upperBoundCeiling": "806948",
+      "certified": true
+    },
+    {
+      "rank": 24,
+      "horizon": "998001",
+      "roots": [
+        5,
+        7,
+        9,
+        11,
+        13,
+        15,
+        19,
+        25,
+        31,
+        39,
+        51,
+        63,
+        79,
+        99,
+        125,
+        159,
+        199,
+        251,
+        315,
+        397,
+        501,
+        631,
+        793,
+        999
+      ],
+      "epsilonDenominator": "1000000000",
+      "upperBoundCeiling": "733010608",
+      "certified": true
+    }
+  ],
+  "cases": [
+    {
+      "N": 1000000,
+      "eps": 0.001,
+      "states": 38,
+      "h": 0.6796962780323169,
+      "lo": -33,
+      "hi": 4,
+      "bound": 0.000376985247122618,
+      "maxObservedError": 0.0001328554968172968,
+      "at": 1000000,
+      "checked": 19900
+    },
+    {
+      "N": 1000000,
+      "eps": 0.000001,
+      "states": 81,
+      "h": 0.39665401873101697,
+      "lo": -73,
+      "hi": 7,
+      "bound": 5.721860895386821e-7,
+      "maxObservedError": 2.1664729787929105e-7,
+      "at": 1000000,
+      "checked": 19900
+    },
+    {
+      "N": 1000000,
+      "eps": 1e-9,
+      "states": 141,
+      "h": 0.28003817655582647,
+      "lo": -128,
+      "hi": 12,
+      "bound": 4.850222570280199e-10,
+      "maxObservedError": 2.3471780075112747e-10,
+      "at": 1000000,
+      "checked": 19900
+    }
+  ],
+  "controls": 6
+}
