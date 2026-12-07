@@ -18,6 +18,8 @@ Initial reference intake only. A dated search for the latest publications, candi
 
 ## INFINITUM research
 
+[Approximate dimension bounds](approximate-dimension.md): written arguments establish logarithmic state growth in horizon at fixed relative tolerance below 1/5. A higher-order Gaussian panel experiment uses 180 terms at one million ages with a tighter error ceiling than the original 268-term midpoint baseline. Exact constants, independent review and roundoff certification remain outstanding.
+
 [Optimal exact finite-horizon realization](finite-horizon.md): a written proof gives the sharp minimum dimension ceil(N/2) for matching the first N scalar harmonic impulse coefficients with a real linear time-invariant state system and no separate direct feedthrough. Gauss quadrature attains the lower bound. [Exact arithmetic checks](../../research/evidence/eng-01-prefix.json) cover orders 1–16; independent review and formal verification remain outstanding.
 
 [Fundamental limits of harmonic recurrent memory](limitations.md) establishes two written impossibility arguments: a finite stable exponential mixture cannot maintain uniformly bounded relative error below 1 for all ages, and no finite-dimensional linear time-invariant system realizes the exact harmonic kernel. Independent and formal review remain outstanding.
