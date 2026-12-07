@@ -54,6 +54,10 @@ The Möbius reference is separately subject to the same applicable gates. Its co
 
 Rechecked on 2026-12-07: [Clay's 4 December statement](https://www.claymath.org/news/millennium-prize-problems-update/) acknowledges the Riemann announcement and Navier–Stokes claims while preserving evaluation; [Lean/Mathlib's 21 November statement](https://leanprover-community.github.io/blog/posts/riemann-hypothesis/) certifies the RH statement and proof. This is external evidence, not local verification. Other literature gaps remain as listed.
 
+## Runtime qualification progress
+
+Three exact-blob standalone tests have passed under Node.js 22.16.0: [Möbius topology](evidence/ref-mobius-node.json), [Collatz residue descent](evidence/inf-03-residues-node.json), and [perfect cuboid congruences](evidence/inf-09-congruences-node.json). The latter two reproduce the 63,422/65,536 depth-16 residue count and the exact eight-modulus CRT count, respectively. This establishes only the recorded runtime checks, not complete lane acceptance, independent review, or a full clean-checkout run.
+
 ## Current release blockers
 
 - No complete independent lane reviews or formal-check receipts for local arguments.
