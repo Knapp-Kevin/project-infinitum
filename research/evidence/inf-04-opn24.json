@@ -1,0 +1,75 @@
+{
+  "method": "Two independently implemented tape representations in controlled JS isolate, compared every executed defined transition; standalone Node not run; no Lean execution",
+  "source": "https://www.lirmm.fr/~ochem/opn/OddPerfect24.lean",
+  "machineCode": "1RO0LT_0RI0RC_0RD1RC_1RE1RD_0LG0LF_0LH1LF_0RE1LG_1RB1LH_0LK1RJ_1LS1RJ_0LL1LK_0LM1LL_1RN1LM_0RU0RO_0RP1RO_0RQ1RP_1RR1RQ_0LS0LK_0LA1LS_0RB1LT_0RV0RW_---1RX_1RX1RW_1LK1RX",
+  "opn": {
+    "states": 24,
+    "steps": 100000,
+    "status": "STEP_LIMIT",
+    "visitedMin": -16,
+    "visitedMax": 53,
+    "final": {
+      "step": 100000,
+      "state": "F",
+      "position": 42,
+      "ones": 64,
+      "left": "288225978096811391",
+      "head": 1,
+      "right": "959"
+    },
+    "records": [
+      {
+        "step": 129,
+        "state": "B",
+        "position": 5,
+        "ones": 9,
+        "left": "94",
+        "head": 1,
+        "right": "19"
+      },
+      {
+        "step": 1000,
+        "state": "P",
+        "position": 10,
+        "ones": 17,
+        "left": "14327",
+        "head": 1,
+        "right": "51"
+      },
+      {
+        "step": 10000,
+        "state": "M",
+        "position": 4,
+        "ones": 33,
+        "left": "4063",
+        "head": 1,
+        "right": "16773023"
+      },
+      {
+        "step": 100000,
+        "state": "F",
+        "position": 42,
+        "ones": 64,
+        "left": "288225978096811391",
+        "head": 1,
+        "right": "959"
+      }
+    ]
+  },
+  "controls": [
+    {
+      "status": "HALTED",
+      "steps": 1
+    },
+    {
+      "status": "STEP_LIMIT",
+      "steps": 100
+    },
+    {
+      "status": "HALTED",
+      "steps": 6
+    }
+  ],
+  "invalidControls": 3,
+  "startupMatched": true
+}
