@@ -4,6 +4,8 @@ Research is a portfolio, not a delivery queue. Prefer a tractable unanswered que
 
 When rotating, record the result, evidence boundary, failed or unproductive approach, and exact next question. Prefer primary literature and existing open proof artifacts; reproduce or critique established work rather than claim priority. Do not generate empty tasks or inflate scope just to report activity.
 
+Before preparing a public candidate, consult the [publication qualification gate and lane audit](publication-qualification.md). Qualification work may take precedence over new research when it resolves a concrete evidence gap.
+
 ## Current checkpoint
 
 - **ENG-01 harmonic memory:** parked after [11–38 state bounds at 0.1% tolerance](../problems/ENG-01-harmonic-memory/tighter-bounds.md). Return to stronger componentwise rank bounds, published exponential reduction, or finite-precision recurrent reliability. Formal review outstanding.
