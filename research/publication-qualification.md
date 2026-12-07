@@ -19,6 +19,8 @@ An open conjecture, explicitly incomplete proof attempt, or externally verified 
 
 In addition to lane acceptance, independently verify the root README reader journey and rendered assets, the reference library and all source/test/evidence links, clean-checkout reproducibility, attribution, licensing and redistribution rights, privacy/secret review across the complete Git history and relevant repository metadata, and a versioned citation target (for example a tagged immutable release with citation metadata). Audit applicable rules and checks. Do not infer a license from visibility or third-party licenses. Do not create public release, tag, DOI or change repository visibility without the owner's explicit authorization.
 
+Research scope has no fixed maximum. Admit useful new lanes and foundational theorems with clear relevance, distinct content and a validation plan; extend the qualification inventory when doing so. Freeze a candidate for release review rather than suppressing legitimate discoveries to preserve a completion percentage.
+
 The owner makes the final publication decision against a frozen candidate and its qualification receipts. A zero issue count is hygiene, not release approval. Track concrete defects through the issue lifecycle; preserve long-lived research questions and review gaps in dossiers and this ledger.
 
 ## Baseline audit: 2026-12-07
