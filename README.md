@@ -4,7 +4,7 @@
 
 [![Research status: experimental](assets/research-status.svg)](research/problems.md)
 
-**A mathematical research program for the limits of knowledge, computation and machine intelligence.**
+**A mathematical reference library and research program for the limits of knowledge, computation and machine intelligence.**
 
 ## Why
 
@@ -14,7 +14,7 @@ INFINITUM explores these questions alongside a practical engineering challenge: 
 
 ## What
 
-The project combines mathematical research, numerical experiments and reproducible engineering. Its two connected research tracks are:
+The project combines a reusable reference library, mathematical research, numerical experiments and reproducible engineering. Each problem has a dedicated dossier containing its statement, prerequisites, references, candidate solutions, evidence and research history. Its two connected research tracks are:
 
 - **Mathematical foundations:** open conjectures, irrational constants, infinity, computability and established impossibility theorems.
 - **Bounded-state intelligence:** mathematical models for recurrent memory that do not require revisiting every historical input.
@@ -35,7 +35,7 @@ Connections between these tracks are hypotheses to test, not assumptions. An irr
 
 ### Explore the mathematics
 
-Start with the [problem register](research/problems.md). Each entry distinguishes an unresolved question, external proof announcement, established impossibility or engineering investigation. Then read the [harmonic memory derivation](research/harmonic-memory.md) or the [proof reconstructions](research/established-limits.md). A successful first reading should let you identify one precise theorem statement, its status, and the next missing proof obligation.
+Start with the [problem register](research/problems.md) and follow the stable problem ID to its [dedicated dossier](problems/README.md). Each entry distinguishes an unresolved question, external proof announcement, established impossibility or engineering investigation. Then read the [harmonic memory derivation](research/harmonic-memory.md) or the [proof reconstructions](research/established-limits.md). A successful first reading should let you identify one precise theorem statement, its status, and the next missing proof obligation.
 
 ### Reproduce the engineering experiment
 
@@ -72,7 +72,7 @@ The [canonical register](research/problems.md) contains the full scope and dated
 | Millennium problems | Riemann, Navier–Stokes, Hodge, Birch–Swinnerton-Dyer, Yang–Mills, P versus NP, and the solved Poincaré conjecture |
 | Neural sequence modeling | Harmonic recurrent memory |
 
-External advances are credited to their authors. The [Clay update of December 4, 2026](https://www.claymath.org/news/millennium-prize-problems-update/) acknowledges a formally verified Riemann proof announcement and the Navier–Stokes solution claim; its evaluation process remains ongoing. INFINITUM does not claim either discovery.
+External advances are credited to their authors. Start with the [Riemann hypothesis dossier](problems/INF-05-riemann-hypothesis/README.md) and its [working proof artifact inventory](problems/INF-05-riemann-hypothesis/artifacts.md), the [Navier–Stokes dossier](problems/INF-10-navier-stokes/README.md), or the [Poincaré dossier](problems/INF-21-poincare/README.md). These are linked upstream resources, not locally reproduced proofs. Other dossiers have baseline references and explicit literature-refresh gaps. The [Clay update of December 4, 2026](https://www.claymath.org/news/millennium-prize-problems-update/) acknowledges a formally verified Riemann proof announcement and the Navier–Stokes solution claim; its evaluation process remains ongoing. INFINITUM does not claim either discovery.
 
 ## Current engineering result
 
@@ -94,7 +94,8 @@ The underlying exponential-sum technique is established prior art, including [Be
 
 | Location | Purpose |
 |---|---|
-| [research/problems.md](research/problems.md) | Canonical research questions and status |
+| [research/problems.md](research/problems.md) | Canonical research index; links to every dedicated dossier |
+| [problems/](problems/README.md) | Dedicated problem spaces, literature, attempts and proof artifacts |
 | [research/harmonic-memory.md](research/harmonic-memory.md) | Derivations, assumptions and error bounds |
 | [research/exact-arithmetic.md](research/exact-arithmetic.md) | Exact rational enclosure and bounded integer surveys |
 | [research/established-limits.md](research/established-limits.md) | Known impossibility proof reconstructions and necessary conditions |
