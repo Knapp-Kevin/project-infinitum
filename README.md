@@ -91,6 +91,9 @@ The project includes a [derivation of the exact-arithmetic error ceiling](resear
 | Normalized weighted aggregation | Controlled short-sequence experiment |
 | Neural language-model accuracy, speed and recall | Not established |
 
+
+A [finite-horizon dimension study](problems/ENG-01-harmonic-memory/approximate-dimension.md) gives matching logarithmic scaling in horizon at fixed relative accuracy under the stated linear system model, and a 180-term higher-order quadrature configuration for a one-million-position horizon. These are written derivations and sampled tests, not independent formal verification or model-performance results.
+
 The underlying exponential-sum technique is established prior art, including [Beylkin and Monzón (2005)](https://doi.org/10.1016/j.acha.2005.01.003). The research opportunity is to evaluate useful architectures and guarantees, not claim ownership of the identity.
 
 ## Repository guide
