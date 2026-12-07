@@ -14,7 +14,7 @@ Tao, [Almost all orbits attain almost bounded values](https://arxiv.org/abs/1909
 
 ## Research and candidate solutions
 
-Initial reference intake only. A dated search for the latest publications, candidate proofs and independent evaluations is pending. Historical references above are starting points, not an assertion of recency or completeness.
+[Literature refresh (2026-12-07)](research.md): Tao's density result, Bařina's published finite verification below 2^71, Angeltveit's 2026 algorithm preprint and the external formalization initiative. Targeted intake; full proof audits pending.
 
 ## INFINITUM research
 
