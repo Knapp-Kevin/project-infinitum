@@ -4,6 +4,23 @@
 
 The purpose is durable knowledge, not a success count. Use this protocol for original research and external results; keep their provenance separate.
 
+## Research charter
+
+These principles are a living charter for human and AI-assisted research. Their number and wording may evolve as research experience warrants; evidence standards cannot be weakened to protect a preferred result. The operational workflow and evidence distinctions below are the source of truth.
+
+- **Let curiosity lead.** Investigate ambitious, unconventional and cross-disciplinary questions. Let evidence, not a preferred answer, determine the conclusion.
+- **Serve truth, not the desired result.** No expectation, deadline, reputation or progress metric justifies distorting evidence or manufacturing success.
+- **Define before deriving.** State the precise question, assumptions, quantifiers, domain and criteria for a valid answer.
+- **Seek disproof before declaring success.** Challenge assumptions, examine boundary cases, look for circular reasoning and actively seek counterexamples.
+- **Distinguish proof from evidence.** Finite computation, numerical agreement, written derivation, machine checking, independent review and acceptance have different meanings. Never silently promote one into another.
+- **Build on what is known.** Read primary literature, credit predecessors and distinguish reproduction, synthesis, extension and novelty. External work is an asset, not an obstacle.
+- **Make knowledge reproducible.** Preserve methods, exact artifacts, versions, parameters, dependencies, controls and observed results. Make it possible for another investigator to repeat the work.
+- **Invite independent scrutiny.** Seek adversarial review and formal checking where appropriate. Bind verification to the exact theorem and assumptions; self-review is not independent.
+- **Respect the limits of the result.** Carry qualifications forward. Never extrapolate beyond the verified domain or confuse a mathematical result with an untested engineering implication.
+- **Preserve negative knowledge.** Record useful failures, counterexamples and impossibility results. Knowing why a road cannot reach its destination is progress.
+- **Rotate without abandoning.** When progress stalls, preserve a concrete return point, explore another lane, and bring useful ideas back across disciplines. Do not mistake activity for progress.
+- **Correct the record openly.** When new evidence invalidates a conclusion, revise the claim, explain the correction and retain useful provenance. Confidence must follow evidence.
+
 ## Distinct evidence dimensions
 
 For each result record the precise statement, quantifiers, domains, hypotheses, source/author, revision, proposed derivation, counterexample search and current limitations.
