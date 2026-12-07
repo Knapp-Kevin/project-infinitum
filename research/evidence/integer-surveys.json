@@ -1,0 +1,33 @@
+{
+  "method": "Controlled JS isolate execution; exact BigInt for Collatz, bounded exact integer Number arithmetic for primes and cuboids; standalone Node invocation not run",
+  "collatz": {
+    "verifiedThrough": 100000,
+    "maxDescentSteps": 220,
+    "maxStart": 35655,
+    "maxValue": "1570824736"
+  },
+  "primes": {
+    "verifiedThrough": 100000,
+    "evenCases": 49999,
+    "primeCount": 9592,
+    "twinPairs": 1224,
+    "largestTwin": [
+      99989,
+      99991
+    ],
+    "maxSmallPrime": 293,
+    "hardest": 63274
+  },
+  "cuboids": {
+    "edgeLimit": 300,
+    "bricks": 2,
+    "primitiveBricks": 2,
+    "perfect": 0,
+    "firstBrick": [
+      44,
+      117,
+      240
+    ]
+  },
+  "controls": 5
+}
