@@ -1,0 +1,54 @@
+{
+  "date": "2026-12-07",
+  "baselineCommit": "8d5f8f74244c08400249757f71296767bf3c5225",
+  "testCommit": "144a6d8061b912b5adb70c2f5c2aabe84c9c186f",
+  "runtime": "Node.js v22.16.0",
+  "command": "node tests/harmonic-roundoff.mjs",
+  "gitBlobs": {
+    "src/harmonic-memory.mjs": "912c847c6b613becc08fa276ac38decadc383f2f",
+    "tests/harmonic-roundoff.mjs": "27c1ecf46d2424ff8ed15b072cfc223521f8f0c7"
+  },
+  "exitCode": 0,
+  "cases": [
+    {
+      "nodes": 268,
+      "steps": 64,
+      "checks": 192,
+      "certified": 64,
+      "unavailable": 0
+    },
+    {
+      "nodes": 3,
+      "steps": 128,
+      "checks": 384,
+      "certified": 128,
+      "unavailable": 0
+    },
+    {
+      "nodes": 3,
+      "steps": 128,
+      "checks": 384,
+      "certified": 128,
+      "unavailable": 0
+    },
+    {
+      "nodes": 1,
+      "steps": 8,
+      "checks": 24,
+      "certified": 8,
+      "unavailable": 0
+    },
+    {
+      "nodes": 1,
+      "steps": 2,
+      "checks": 4,
+      "certified": 0,
+      "unavailable": 2
+    }
+  ],
+  "checks": 988,
+  "certified": 328,
+  "unavailable": 2,
+  "relativeOnlyCounterexample": true,
+  "method": "Actual Node execution in isolated local directory. Retrieved recurrence source matched Git blob before execution; newly committed test matched executed local blob by readback. Exact dyadic comparisons using BigInt. Not a full checkout, runtime certification of transcendental functions, independent mathematical review or proof assistant verification."
+}
