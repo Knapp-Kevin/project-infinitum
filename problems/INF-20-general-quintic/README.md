@@ -14,7 +14,7 @@ Abel (1824), impossibility of a general radical solution; Galois theory and the 
 
 ## Research and candidate solutions
 
-Initial reference intake only. A dated search for the latest publications, candidate proofs and independent evaluations is pending. Historical references above are starting points, not an assertion of recency or completeness.
+[Explicit Galois obstruction](explicit-obstruction.md) includes dated textbook source intake for the radical-solvability criterion, an explicit nonsolvable polynomial and an elementary prime-degree group lemma. This is a targeted reference review rather than an exhaustive literature survey.
 
 ## INFINITUM research
 
