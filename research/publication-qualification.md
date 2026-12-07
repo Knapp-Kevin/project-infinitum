@@ -70,6 +70,8 @@ INF-16/17/18: [logic and Diophantine bridge](../reference/computation-and-diopha
 
 The [Möbius banner qualification receipt](evidence/ref-mobius-banner.json) records local generation, visual inspection and matching committed blobs for the new [banner](../assets/banner.svg) and [generator](../scripts/generate-banner.mjs). GitHub rendered reader acceptance remains outstanding.
 
+ENG-01: [reliability and normalization study](../problems/ENG-01-harmonic-memory/reliability.md) records a reproduced finite-input overflow defect and transactional repair, plus a sharp exact-arithmetic mean-error bound. [Exact-blob runtime receipt](evidence/eng-01-reliability.json) records three passing Node commands against the repaired source, including the original regression. This raises the recorded standalone experiment coverage to eight of fifteen test files, subject to their recorded source revisions. Full suite, independent review and roundoff certification remain outstanding.
+
 ## Current release blockers
 
 - No complete independent lane reviews or formal-check receipts for local arguments.
