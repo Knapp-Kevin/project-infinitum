@@ -27,6 +27,10 @@ A valid disproof or counterexample is a result, not a failed metric. An unresolv
 6. Audit novelty separately; credit established mathematical results. Do not claim discovery from rediscovering a known theorem.
 7. Correct prior claims visibly if evidence changes; preserve rejected approaches where useful.
 
+## Research rotation
+
+Use [research rotation and return points](rotation.md) to preserve evidence and exact next obligations when switching lanes. External literature and meaningful disproofs are valuable outcomes, even when no original theorem is established.
+
 ## Explicit non-goals
 
 No fabricated citations, phantom experiments, unstated assumptions, exaggerated novelty or invented acceptance. No obligation to produce a positive result. The workspace is a delegated research environment, not evidence of autonomous personal goals, emotions or independent agency.
