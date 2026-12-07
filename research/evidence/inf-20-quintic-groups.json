@@ -1,0 +1,53 @@
+{
+  "date": "2026-12-07",
+  "path": "tests/quintic-groups.mjs",
+  "gitBlob": "c7194b24b5fd432ed9b4dd3f0a95e0844e8ece6d",
+  "sha256": "4d937509533e46e8846fb644075e7a01a300372479cc248a428aa05414563cfb",
+  "runtime": "Node.js v22.16.0",
+  "command": "node tests/quintic-groups.mjs",
+  "exitCode": 0,
+  "rows": [
+    {
+      "n": 2,
+      "orders": [
+        2,
+        1
+      ]
+    },
+    {
+      "n": 3,
+      "orders": [
+        6,
+        3,
+        1
+      ]
+    },
+    {
+      "n": 4,
+      "orders": [
+        24,
+        12,
+        4,
+        1
+      ]
+    },
+    {
+      "n": 5,
+      "orders": [
+        120,
+        60,
+        60
+      ]
+    }
+  ],
+  "generationChecks": 10,
+  "negativeControls": 2,
+  "crosscheck": {
+    "library": "SymPy 1.14.0",
+    "polynomial": "x**5-4*x+2",
+    "isIrreducible": true,
+    "realRootCount": 3,
+    "galoisGroupOrder": 120
+  },
+  "limitations": "Isolated test file, not full checkout; SymPy separate implementation, not independent reviewer. No formal proof checker run."
+}
