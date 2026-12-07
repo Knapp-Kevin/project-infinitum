@@ -14,7 +14,7 @@ Harmonic sums, logarithms, asymptotic expansions, rational approximation, intege
 
 ## Research and candidate solutions
 
-Initial reference intake only. A dated search for the latest publications, candidate proofs and independent evaluations is pending. Historical references above are starting points, not an assertion of recency or completeness.
+[Literature and proof routes (2026-12-07)](research.md): Sondow's integral criterion, hypergeometric linear forms, conditional estimates and computer-assisted rational approximation. Targeted source intake, not a complete proof audit.
 
 ## INFINITUM research
 
