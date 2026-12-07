@@ -54,6 +54,8 @@ Geometric constructions, spaces, manifolds and invariants.
 
 Axioms, formal systems, cardinality, independence and proof.
 
+- [Computation, proof and Diophantine equations](computation-and-diophantine.md) (proof-search limits, exact bounded encoding, and reductions).
+
 - [INF-06: Continuum hypothesis](../problems/INF-06-continuum-hypothesis/README.md)
 - [INF-16: Halting](../problems/INF-16-halting-problem/README.md)
 - [INF-17: Hilbert tenth](../problems/INF-17-hilbert-tenth/README.md)
