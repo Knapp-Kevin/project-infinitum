@@ -15,6 +15,8 @@ Every dossier has a README with exact statement and scope, prerequisite concepts
 
 ## Evidence policy
 
+Apply the [mathematical verification protocol](../research/verification.md) to every material result.
+
 Keep author claims, independently machine-checked statements, local reproduction, human peer review, and institutional acceptance separate. For an external result record publication date, source link, exact target, artifact revision, reported assumptions and independent evidence. A mutable URL is not a pinned artifact. Do not copy material without checking permission, notices and attribution; prefer upstream links for large proofs. An unsuccessful local test is not proof of mathematical falsehood.
 
 For research refreshes, distinguish latest located research from exhaustive review. Record the search date and source scope, and label unreviewed entries explicitly. Keep rejected approaches and counterexamples when they prevent repeat work.
