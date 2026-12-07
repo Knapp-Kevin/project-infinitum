@@ -1,0 +1,14 @@
+# Research rotation and return points
+
+Research is a portfolio, not a delivery queue. Prefer a tractable unanswered question, external literature or a meaningful counterexample over repeated marginal experimentation. Rotate when progress stalls, a method needs independent review, or another problem offers useful new techniques. A rotation is not abandonment and does not change the canonical mathematical status.
+
+When rotating, record the result, evidence boundary, failed or unproductive approach, and exact next question. Prefer primary literature and existing open proof artifacts; reproduce or critique established work rather than claim priority. Do not generate empty tasks or inflate scope just to report activity.
+
+## Current checkpoint
+
+- **ENG-01 harmonic memory:** parked after [11–38 state bounds at 0.1% tolerance](../problems/ENG-01-harmonic-memory/tighter-bounds.md). Return to stronger componentwise rank bounds, published exponential reduction, or finite-precision recurrent reliability. Formal review outstanding.
+- **INF-03 Collatz:** [symbolic residue descent](../problems/INF-03-collatz/residue-descent.md) and [external literature](../problems/INF-03-collatz/research.md). Return to adaptive stopping times and the relationship with inverse-orbit constraints, using the published sieve literature. Fixed-depth exhaustive coverage is impossible.
+- **INF-01 Euler–Mascheroni:** [literature routes](../problems/INF-01-euler-mascheroni/research.md). Return to the original Sondow definitions and exact identity; finite denominator exclusion is insufficient.
+- **Other dossiers:** rotate opportunistically from the [canonical register](problems.md). Prefer concrete proof reconstruction, literature intake, counterexample or reproducible experiment.
+
+This is a manually maintained research checkpoint, not an automated schedule, promise of future autonomous work, or proof status register.
