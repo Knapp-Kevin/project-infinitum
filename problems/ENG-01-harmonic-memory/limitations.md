@@ -38,4 +38,4 @@ The useful objective is a finite-horizon approximation with a transparent budget
 - Standard Hankel-rank criterion for finite-dimensional linear system realization (Ho–Kalman).
 - Standard Hilbert matrix integral representation and positive definiteness.
 
-Local evidence is an independently reasoned written proof, not a formal proof-checker receipt. No external novelty or priority claim.
+Local evidence consists of written arguments by the same research assistant, not an independent review or a formal proof-checker receipt. See the [finite-horizon dimension theorem](finite-horizon.md) for a matching lower and upper bound when only a finite impulse prefix must be exact. No external novelty or priority claim.
