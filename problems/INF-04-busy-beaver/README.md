@@ -18,6 +18,8 @@ Radó (1962), On Non-Computable Functions; [Busy Beaver Challenge](https://bbcha
 
 ## INFINITUM research
 
+[Finite-window nonhalting certificates](window-certificates.md): 4,522 small-machine closure sets verified; the 24-state reduction remains unresolved because all tested windows admit abstract halts. Soundness argument documented; formal review pending.
+
 Cross-lane lead: the [odd perfect number research intake](../INF-14-odd-perfect-number/research.md) records an author-reported two-symbol, 24-state machine reduction. Audit the exact machine and theorem before interpreting any halting or Busy Beaver consequence.
 
 [24-state odd-perfect-number reduction audit](odd-perfect-reduction.md): primary Lean theorem and machine convention inspected; two local tape representations agreed through 100,000 steps, including the specified startup configuration. No halt observed within budget, not a nonhalting proof. Local Lean compilation and axiom audit pending. No local exhaustive enumeration yet.
