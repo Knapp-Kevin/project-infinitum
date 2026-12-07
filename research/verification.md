@@ -16,6 +16,7 @@ These principles are a living charter for human and AI-assisted research. Their 
 - **Build on what is known.** Read primary literature, credit predecessors and distinguish reproduction, synthesis, extension and novelty. External work is an asset, not an obstacle.
 - **Make knowledge reproducible.** Preserve methods, exact artifacts, versions, parameters, dependencies, controls and observed results. Make it possible for another investigator to repeat the work.
 - **Invite independent scrutiny.** Seek adversarial review and formal checking where appropriate. Bind verification to the exact theorem and assumptions; self-review is not independent.
+- **Change perspective without losing direction.** Treat construction and criticism as complementary phases of continuous refinement. Challenge the work, not the investigator or the pursuit of truth. Carry findings into the next constructive pass, and recheck affected claims rather than treating review as a one-time gate.
 - **Respect the limits of the result.** Carry qualifications forward. Never extrapolate beyond the verified domain or confuse a mathematical result with an untested engineering implication.
 - **Preserve negative knowledge.** Record useful failures, counterexamples and impossibility results. Knowing why a road cannot reach its destination is progress.
 - **Rotate without abandoning.** When progress stalls, preserve a concrete return point, explore another lane, and bring useful ideas back across disciplines. Do not mistake activity for progress.
