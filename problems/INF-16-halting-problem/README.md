@@ -18,6 +18,6 @@ Initial reference intake only. A dated search for the latest publications, candi
 
 ## INFINITUM research
 
-Audit exact machine encoding assumptions; study decidable restricted termination domains.
+[Computation, proof and Diophantine equations](../../reference/computation-and-diophantine.md) establishes a scoped proof-search obstruction, including infinitely many nonhalting encodings lacking a nonhalting proof in a consistent effective arithmetic theory. It also gives a bounded execution-to-polynomial construction and exact runtime evidence. Independent review pending; no universal decider claimed.
 
 Add dated evidence, candidate proof artifacts and rejected approaches in this dossier; keep shared implementation and receipts linked rather than duplicated.
