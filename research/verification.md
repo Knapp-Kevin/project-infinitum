@@ -1,5 +1,7 @@
 # Mathematical claim and verification protocol
 
+**Be ambitious in what we investigate, conservative in what we claim, and relentless in what we verify.**
+
 The purpose is durable knowledge, not a success count. Use this protocol for original research and external results; keep their provenance separate.
 
 ## Distinct evidence dimensions
