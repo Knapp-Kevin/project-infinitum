@@ -40,4 +40,4 @@ The literature connection is the sharp total-variation versus Hilbert projective
 
 The [normalized-bound test](../../tests/harmonic-normalized-bound.mjs) enumerates 32,768 triples of positive integer weights, factors in [1,4] and values +/-1, comparing exact BigInt rational expressions against the sharp 2/3 bound. It found 54 equality cases, verified an explicit sharp witness and rejected a false 1/2 bound. These finite checks support the written argument but are not a general proof.
 
-Next: quantify recurrence roundoff for bounded input magnitude and horizons, including decay rounding near 1, cancellation, accumulation order and underflow. Distinguish the exact kernel perturbation error from recurrence arithmetic error. Review both the proof and repair independently before publication.
+The follow-up [roundoff analysis](roundoff.md) derives conditional bounds for stored binary64 parameters, including cancellation and gradual underflow, and checks them against exact dyadic reference arithmetic. Next: certify the stored kernel's approximation to the ideal harmonic kernel and combine both errors using outward arithmetic. Independent review remains required.
