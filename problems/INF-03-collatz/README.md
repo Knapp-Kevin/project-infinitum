@@ -18,6 +18,8 @@ Tao, [Almost all orbits attain almost bounded values](https://arxiv.org/abs/1909
 
 ## INFINITUM research
 
+[Symbolic residue descent](residue-descent.md): exact affine certificates cover 63422 of 65536 residue classes at depth 16; an explicit all-odd family obstructs universal fixed-depth descent. This proves descent in the certified classes, not universal convergence.
+
 [Finite survey](../../research/exact-arithmetic.md#inf-03-collatz); [source](../../src/integer-surveys.mjs); [receipt](../../research/evidence/integer-surveys.json). Derive symbolic descent classes.
 
 No new open-problem solution claimed. Add dated evidence, candidate proof artifacts and rejected approaches in this dossier; keep shared implementation and receipts linked rather than duplicated.
