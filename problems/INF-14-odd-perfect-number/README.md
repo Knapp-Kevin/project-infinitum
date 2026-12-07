@@ -14,7 +14,7 @@ Euler's necessary form N=p^α m² with p≡α≡1 mod 4 and gcd(p,m)=1; Ochem an
 
 ## Research and candidate solutions
 
-Initial reference intake only. A dated search for the latest publications, candidate proofs and independent evaluations is pending. Historical references above are starting points, not an assertion of recency or completeness.
+[Literature intake (2026-12-07)](research.md): published bounds and author-reported computational extensions are distinguished. Includes an external reported reduction to a 24-state Turing machine; local verification pending.
 
 ## INFINITUM research
 
